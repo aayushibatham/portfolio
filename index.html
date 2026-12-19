@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aayushi Batham | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container hero">
+    <h1>Aayushi Batham</h1>
+    <p class="subtitle">
+      BE in Electronics & Telecommunication (EXTC) · Thadomal Shahani College of Engineering, Mumbai · CGPA: 8.84
+    </p>
+    <p class="bio">
+      Final-year Electronics & Telecommunication Engineering student skilled in C/C++, Python, SQL, and machine learning frameworks, with hands-on experience in high-performance computing and end-to-end application development. Seeking software engineering roles building scalable, intelligent software solutions.
+    </p>
+    <div class="links">
+      <a href="https://github.com/aayushibatham" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/aayushi-batham" target="_blank">LinkedIn</a>
+      <a href="mailto:aayushitsec@gmail.com">Email</a>
+      <a href="#projects">Projects</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="card">
+        <h3>Project Intern — Tata Advanced Systems Limited</h3>
+        <p class="meta">Aug 2026 – Present</p>
+        <ul>
+          <li>Engineered a high-throughput, low-latency video redaction pipeline using Python; decoupled inference from rendering with multi-threaded GPU processing to maintain under 30 ms per-frame latency on live RTSP streams.</li>
+          <li>Deployed parallelized YOLOv8/v11 and MediaPipe models for multi-object spatial tracking across edge NPUs and central GPU servers.</li>
+          <li>Architected a zero-trust cryptographic engine using AES-256 encrypted sidecar payloads for on-demand recovery of sensitive ROI pixels.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Project Intern — Bhabha Atomic Research Centre (BARC)</h3>
+        <p class="meta">June 2026 – July 2026</p>
+        <ul>
+          <li>Designed a soft-processor-based digital gain controller on an Artix-7 FPGA, integrating AXI UART Lite and AXI GPIO buses for serial and hardware control.</li>
+          <li>Developed a C-based nearest-neighbour lookup algorithm for fast resistance selection, driving 16-bit GPIO control signals across TMUX7213 analog switches with zero resistance error across all target gain configurations.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="card">
+        <h3>E-Commerce Review Sentiment Analysis & Customer Segmentation</h3>
+        <p class="meta">Python · Scikit-learn · NLP · KMeans</p>
+        <ul>
+          <li>Built an end-to-end NLP and machine learning pipeline to classify sentiment on 10,000+ product reviews, achieving ~92% accuracy with Logistic Regression and Random Forest models.</li>
+          <li>Applied K-Means clustering to segment products into marketing groups based on customer sentiment patterns, supporting data-driven strategy recommendations.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>HR Employee Performance & Workforce Analytics Dashboard</h3>
+        <p class="meta">Power BI · DAX · Data Modeling</p>
+        <ul>
+          <li>Modeled a relational HR dataset (employees, performance, attendance) and built an interactive four-page report with DAX-driven KPIs, trend analysis, and drillthrough employee profiles.</li>
+          <li>Delivered insights on attrition drivers and training-performance correlation using heatmaps, scatter analysis, and time-intelligence measures.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Stock Exchange Language Model</h3>
+        <p class="meta">Python · TensorFlow/Keras · Flask · Chart.js</p>
+        <ul>
+          <li>Developed a GPT-style decoder-only transformer from scratch in TensorFlow/Keras for financial text generation, with a custom tokenizer and training pipeline using Hugging Face's Financial PhraseBank.</li>
+          <li>Built an interactive Flask web application with real-time text generation and dynamic training-performance visualization using Chart.js.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="card">
+        <p><strong>Programming Languages:</strong> C/C++, Python, SQL, MATLAB, Verilog</p>
+        <p><strong>Libraries & Frameworks:</strong> NumPy, Pandas, SciPy, Scikit-Learn, TensorFlow, PyTorch, OpenCV, Flask, LangChain, LangGraph</p>
+        <p><strong>Data & Analytics:</strong> Statistical Modeling, Machine Learning, NLP, LLMs, Data Modeling, Power BI</p>
+        <p><strong>Tools & Platforms:</strong> Git, GitHub, Docker, Linux/Unix CLI, Visual Studio Code, Vivado, Microsoft Office Suite</p>
+      </div>
+    </section>
+
+    <section id="leadership">
+      <h2>Leadership</h2>
+      <div class="card">
+        <h3>Secretary, IETE-TSEC</h3>
+        <p class="meta">Mar 2025 – Mar 2026</p>
+        <p>Led a 55-member student organization, coordinating cross-functional teams to plan and execute 8+ technical symposiums, hackathons, and workshops under strict timelines.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© 2026 Aayushi Batham · Mumbai, India · Deployed on Vercel</p>
+  </footer>
+</body>
+</html>
+```[cite: 2]
+
+Also add this small block at the bottom of your **`style.css`** so the bullet lists inside your cards have clean spacing:
+
+```css
+.card ul {
+  margin-left: 1.25rem;
+  margin-top: 0.4rem;
+}
+
+.card li {
+  margin-bottom: 0.35rem;
+}
