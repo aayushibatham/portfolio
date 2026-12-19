@@ -5,69 +5,128 @@
 }
 
 body {
-  font-family: system-ui, -apple-system, sans-serif;
-  line-height: 1.6;
-  color: #111;
-  background: #fff;
-  max-width: 720px;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: #0a0a0a;
+  color: #e5e5e5;
+  line-height: 1.65;
+  max-width: 780px;
   margin: 0 auto;
-  padding: 3rem 1.25rem;
+  padding: 4rem 1.5rem 2.5rem;
+}
+
+.hero {
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid #262626;
 }
 
 h1 {
-  font-size: 2rem;
-  margin-bottom: 0.25rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #ffffff;
 }
 
-h2 {
-  font-size: 1.25rem;
-  margin: 2.25rem 0 0.75rem;
-  border-bottom: 1px solid #e5e5e5;
-  padding-bottom: 0.25rem;
-}
-
-h3 {
-  font-size: 1rem;
-  margin-top: 1rem;
-}
-
-.subtitle,
-.meta,
-.footer {
-  color: #555;
-  font-size: 0.9rem;
+.subtitle {
+  color: #a3a3a3;
+  font-size: 0.95rem;
+  margin-top: 0.4rem;
 }
 
 .bio {
-  margin-top: 0.75rem;
+  color: #d4d4d4;
+  margin-top: 1.25rem;
+  max-width: 620px;
 }
 
 .links {
-  margin-top: 1rem;
+  margin-top: 1.5rem;
   display: flex;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
 }
 
-a {
-  color: #111;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+.links a {
+  color: #f5f5f5;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.45rem 1rem;
+  border: 1px solid #262626;
+  border-radius: 999px;
+  background-color: #141414;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
-ul {
-  margin: 0.4rem 0 0 1.2rem;
+.links a:hover {
+  background-color: #1f1f1f;
+  border-color: #525252;
 }
 
-li {
-  margin-bottom: 0.3rem;
+section {
+  margin-top: 3rem;
 }
 
-.card {
+h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #a3a3a3;
   margin-bottom: 1.25rem;
 }
 
+.card {
+  background-color: #111111;
+  border: 1px solid #222222;
+  border-radius: 12px;
+  padding: 1.25rem 1.4rem;
+  margin-bottom: 1rem;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.card:hover {
+  border-color: #404040;
+  transform: translateY(-2px);
+}
+
+.card h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: #a3a3a3;
+  margin: 0.2rem 0 0.65rem;
+}
+
+.card ul {
+  margin-left: 1.2rem;
+  color: #d4d4d4;
+  font-size: 0.95rem;
+}
+
+.card li {
+  margin-bottom: 0.4rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #d4d4d4;
+  margin-bottom: 0.35rem;
+}
+
+.card strong {
+  color: #ffffff;
+  font-weight: 500;
+}
+
 .footer {
-  margin-top: 3rem;
-  padding-top: 1rem;
-  border-top: 1px solid #e5e5e5;
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #262626;
+  text-align: center;
+  color: #737373;
+  font-size: 0.85rem;
 }
